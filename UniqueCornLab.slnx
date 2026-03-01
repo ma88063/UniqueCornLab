@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="UniqueCornLab/UniqueCornLab.vcxproj" Id="a264ae22-62c3-4558-bd23-861f0245c2e2" />
+</Solution>
